@@ -1,0 +1,122 @@
+[
+  {
+    "nombre": "Violeta",
+    "color": "#704589",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510108_violeta_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Rosa",
+    "color": "#e9a7bb",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510106_rosa_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Rojo",
+    "color": "#c83532",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510110_rojo_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Negro",
+    "color": "#282b2b",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510120_negro_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Amarillo",
+    "color": "#f1c82f",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510102_amarillo_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Chocolate",
+    "color": "#604034",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510117_chocolate_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Naranja",
+    "color": "#eb7c2c",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510109_naranja_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Piel",
+    "color": "#eac1a2",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510104_piel_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Azul oscuro",
+    "color": "#244a93",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510116_azul_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Azul claro",
+    "color": "#5799c6",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510124_azul-pal_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Verde agua",
+    "color": "#86c5b7",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510121_acqua_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Verde oscuro",
+    "color": "#287447",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510113_verde_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Verde claro",
+    "color": "#95c550",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510111_verde-manzana_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Plateado",
+    "color": "#adb1b2",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510204_plata_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Metalizado"
+  },
+  {
+    "nombre": "Blanco",
+    "color": "#f4f3ed",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510101_blanco_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Dorado",
+    "color": "#c6a452",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510205_dorado_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Metalizado"
+  },
+  {
+    "nombre": "Lila",
+    "color": "#b9a2ca",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510105_lila_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Celeste",
+    "color": "#8ac5dc",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510114_celeste_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  },
+  {
+    "nombre": "Translúcido natural",
+    "color": "#e3dfcf",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510301_natural-translucido_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Translúcido"
+  },
+  {
+    "nombre": "Gris",
+    "color": "#8e9391",
+    "imagen": "https://i0.wp.com/printalot.com.ar/wp-content/uploads/2026/08/FPLA17510119_gris_2_caja.jpg?resize=600%2C600&ssl=1",
+    "acabado": "Clásico"
+  }
+]
